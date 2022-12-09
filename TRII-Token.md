@@ -15,5 +15,7 @@ Our leadership leaded well known companies in Germany : goetel GmbH, Komnexx Gmb
 
 ## WHAT WE DO?
 
-We are working hard to engage in sustainable environmental projects that combines the requirement of sustainable energy and the autonomy of its resources, thats why we developed SES EU as an infrastructural design to achieve a decentralized energetic solutions. SES EU concept is an aggregation of many sustainable projects like photovoltaic technologies, bio-gas gained from recycled waste, district heating, wind energy, emissions free architectural buildings...etc
+We are working hard to engage in sustainable environmental projects that combines the requirement of sustainable energy and the autonomy of its resources, thats why we developed SES EU as an infrastructural design to achieve decentralized energetic solutions. SES EU concept is an aggregation of many sustainable projects like photovoltaic technologies, bio-gas gained from recycled waste, district heating, wind energy, emissions free architectural buildings...etc
+
+
 
