@@ -1,4 +1,4 @@
-# TRII Token - A Green Smart Reflectionary Token
+# Hold TRII Token and get redwarded
 
 ## INTRODUCTION
 
