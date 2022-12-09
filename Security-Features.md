@@ -12,3 +12,7 @@ We have prepared a detailed report and it is available for all to peruse.
 
 * ## No Lock 
 > No stops or locks for function modules of the smart contract.
+
+* ## Max Wallet
+> a non-whitelisted wallet can only hold a specified number of TRII Token.
+
