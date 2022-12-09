@@ -19,4 +19,6 @@ We have prepared a detailed report and it is available for all to peruse.
 * ## Max Transaction
 > A non-whitelisted wallet can transfer 0.2% of the TRII Token total supply. A good example for a whitelisted wallet is an Exchange Hot Wallet.
 
+* ## CoolDown Timer
+> Functionality to limit the number of transactions that a wallet can make within a 24-hour span.
 
