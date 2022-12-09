@@ -1,5 +1,7 @@
 # Hold TRII Token and get redwarded
 
+![TRII_Token_gold](https://user-images.githubusercontent.com/120115619/206625466-87a90415-8548-4ba9-b045-e9c72aefe277.jpeg)
+
 ## INTRODUCTION
 
 With TRII Token , we want to encourage crypto investors to support our unique environmental project SES EU. We have worked hard to create an innovative reflectionary token using a highly secure and intellegent Smart Contract not only to prevent price manipulations but also to guarantee a natural price growth. This project focuses on transparency as a basis for business operations, whether with investors or with crypto platforms such as Exchanges, Crypto Media and Coin-Tracking platforms.
