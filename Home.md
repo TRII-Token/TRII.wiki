@@ -11,7 +11,7 @@ With TRII Token , we want to encourage crypto investors to support our unique en
 
 ## WHO WE ARE?
 
-We are two teams located in two different countries. The first team is a part of a moroccan company which has its HQ in Casablanca. The second team is built by a small group of freelancers in Germany. Our leadership leaded well known companies in Germany : goetel GmbH, Komnexx GmbH, Ruhe Agrar GmbH, inexio Breitband GmbH and more other companies.
+We are two teams located in two different countries. The first team is a part of a moroccan company TRII DIENSTLEISTUNG SARL which has its HQ in Casablanca. The second team is built by a small group of freelancers in Germany. Our leadership leaded well known companies in Germany : goetel GmbH, Komnexx GmbH, Ruhe Agrar GmbH, inexio Breitband GmbH and more other companies.
 
 ## WHAT WE DO?
 
