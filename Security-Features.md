@@ -16,7 +16,7 @@ We have prepared a detailed report and it is available for all to peruse.
 * ## Max Wallet
 > a non-whitelisted wallet can only hold a specified number of TRII Token.
 
-*## Max Transaction
+* ## Max Transaction
 > A non-whitelisted wallet can transfer 0.2% of the TRII Token total supply. A good example for a whitelisted wallet is an Exchange Hot Wallet.
 
 
