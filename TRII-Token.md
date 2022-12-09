@@ -1,6 +1,9 @@
-# Hold TRII Token and get redwarded
+
 
 ![TRII_Token_gold](https://user-images.githubusercontent.com/120115619/206625466-87a90415-8548-4ba9-b045-e9c72aefe277.jpeg)
+
+
+# A Green Smart Reflectionary Token
 
 ## INTRODUCTION
 
