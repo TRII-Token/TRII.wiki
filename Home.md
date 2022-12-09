@@ -1,1 +1,18 @@
-Welcome to the TRII wiki!
+
+
+![TRII_Token_gold](https://user-images.githubusercontent.com/120115619/206625466-87a90415-8548-4ba9-b045-e9c72aefe277.jpeg)
+
+
+# TRII Token - A Green Smart Reflectionary Token
+
+## INTRODUCTION
+
+With TRII Token , we want to encourage crypto investors to support our unique environmental project SES EU. We have worked hard to create an innovative reflectionary token using a highly secure and intelligent Smart Contract not only to prevent price manipulations but also to guarantee a natural price growth while we provide holders instant rewards. This project focuses on transparency as a basis for business operations, whether with investors or with crypto platforms such as Exchanges, Crypto Media and Coin-Tracking platforms.
+
+## WHO WE ARE?
+
+We are two teams located in two different countries. The first team is a part of a moroccan company which has its HQ in Casablanca. The second team is built by a small group of freelancers in Germany. Our leadership leaded well known companies in Germany : goetel GmbH, Komnexx GmbH, Ruhe Agrar GmbH, inexio Breitband GmbH and more other companies.
+
+## WHAT WE DO?
+
+We are working hard to engage in sustainable environmental projects that combines the requirement of sustainable energy and the autonomy of its resources, thats why we developed SES EU as an infrastructural design to achieve decentralized energetic solutions. SES EU concept is an aggregation of many sustainable projects like photovoltaic technologies, bio-gas gained from recycled waste, district heating, wind energy, emissions free architectural buildings and many more.
