@@ -10,6 +10,6 @@ We have prepared a detailed report and it is available for all to peruse.
 * ## Antibot
 Stops all bot wallets from interacting with the smart contract. To enforce fair and natural interactions.
 
-*## No Lock 
+* ## No Lock 
 
 No stops or locks for function modules of the smart contract.
