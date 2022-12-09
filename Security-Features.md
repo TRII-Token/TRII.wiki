@@ -7,10 +7,9 @@ bots and prevent them from manipulating transactions by
 jumping over or under investors while buying or selling TRII Token. We have done research with various known methods to detect vulnerabilities in the smart contract and added to this a manual lookup based on teamwork that brings together two teams specialized in cybersecurity in the blockchain networks.
 We have prepared a detailed report and it is available for all to peruse.
 
-* ## Antibot - BAN BOTS
-
+* ## Antibot
 Stops all bot wallets from interacting with the smart contract. To enforce fair and natural interactions.
 
-## No Lock - DECENTRALIZATION
+*## No Lock 
 
 No stops or locks for function modules of the smart contract.
