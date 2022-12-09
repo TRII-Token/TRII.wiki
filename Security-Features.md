@@ -22,3 +22,6 @@ We have prepared a detailed report and it is available for all to peruse.
 * ## CoolDown Timer
 > Functionality to limit the number of transactions that a wallet can make within a 24-hour span.
 
+* ## No Minting
+> No creation of a specified number of tokens and adds it to the total supply. We think running after an increasing total supply is ugly!
+
