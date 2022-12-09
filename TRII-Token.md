@@ -7,7 +7,7 @@
 
 ## INTRODUCTION
 
-With TRII Token , we want to encourage crypto investors to support our unique environmental project SES EU. We have worked hard to create an innovative reflectionary token using a highly secure and intellegent Smart Contract not only to prevent price manipulations but also to guarantee a natural price growth. This project focuses on transparency as a basis for business operations, whether with investors or with crypto platforms such as Exchanges, Crypto Media and Coin-Tracking platforms.
+With TRII Token , we want to encourage crypto investors to support our unique environmental project SES EU. We have worked hard to create an innovative reflectionary token using a highly secure and intelligent Smart Contract not only to prevent price manipulations but also to guarantee a natural price growth while we provide holders instant rewards. This project focuses on transparency as a basis for business operations, whether with investors or with crypto platforms such as Exchanges, Crypto Media and Coin-Tracking platforms.
 
 ## WHO WE ARE?
 
