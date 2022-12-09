@@ -26,5 +26,5 @@ We have prepared a detailed report and it is available for all to peruse.
 > No creation of a specified number of tokens and adds it to the total supply. We think running after an increasing total supply is ugly!
 
 * ## Blacklist
->Stops malicious wallets from interacting with the smart contract function modules.This function was built to protect TRII Token Community.
+>Stops malicious wallets from interacting with the smart contract function modules.This function is built to protect TRII Token Community.
 
